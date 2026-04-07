@@ -1,0 +1,46 @@
+body {
+    background-color: coral;
+}
+
+.head {
+    color: darkblue;
+}
+
+#bglime {
+    background-color: lime;
+}
+
+.highlight {
+    color: red;
+}
+
+p {
+    color: white;
+}
+
+#para {
+    color: green;
+}
+
+.paraHighlight {
+    color: black;
+    font-size: xx-large;
+}
+
+ul li:first-child a {
+  color: green;
+  background-color: yellow;
+}
+
+ul li:last-child a {
+  color: darkblue;
+  background-color: blueviolet;
+}
+
+ol li:nth-child(2) {
+  color: blue;
+}
+
+ol li:nth-child(3) {
+  color: red;
+}
